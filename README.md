@@ -1,32 +1,33 @@
 # horner
 
-Evaluating a polynomial from the constant term blows up the powers. horner nests the multiplies.
+Polynomial evaluation by Horner's method. Coefficients are lowest degree first: `[2, 3, 1]` is `2 + 3x + x^2`.
 
-Field: Mathematics.
+```python
+import horner
 
-## Run
-
-```
-python horner.py
+horner.horner([2.0, 3.0, 1.0], 2.0)  # 12.0
 ```
 
-## Output from this machine
+`python horner.py` prints:
 
 ```
 12.0
 ```
 
-## Test
+## What it does
+
+Walk the coefficients from the highest degree down: `acc = acc * x + c`. That is `n` multiplies and `n` adds for a degree-`n` polynomial, and it never builds `x**k`.
+
+An empty coefficient list raises `ValueError`.
+
+## Run the tests
 
 ```
 python -m unittest test_horner.py
 ```
 
-Those tests passed before this commit.
-
 ## Limits
 
-- Standard library only.
-- No model weights and no network calls.
-- Later items in ROADMAP.md are not implemented.
+No derivative pass and no complex coefficients. Both are unchecked in `ROADMAP.md`. Standard library only.
 
+MIT.
