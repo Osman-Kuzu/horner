@@ -31,3 +31,16 @@ python -m unittest test_horner.py
 No derivative pass and no complex coefficients. Both are unchecked in `ROADMAP.md`. Standard library only.
 
 MIT.
+## Arguments
+
+```
+python horner.py 2 2,3,1
+```
+
+```
+12.0
+```
+
+The first number is `x`. The second is the coefficients, lowest degree first. No arguments still prints the example above.
+
+`horner_derivative([2, 3, 1], 2)` is the derivative `3 + 2x` at 2, which is `7.0`.

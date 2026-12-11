@@ -8,7 +8,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 - [x] `python -m unittest test_horner.py` passes
 
 ## Later
-- [ ] Derivative by a second Horner pass
+- [x] Derivative by a second Horner pass
 - [ ] Complex coefficients
 
 ## Not in this repository
